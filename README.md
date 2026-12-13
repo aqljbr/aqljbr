@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Aqeel&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=AI%20systems%20you%20can%20audit&descAlignY=58&descSize=20" width="100%" alt="Aqeel — AI systems you can audit"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B7A75,100:1A2A6C&height=200&section=header&text=Aqeel&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=AI%20systems%20you%20can%20audit&descAlignY=58&descSize=20" width="100%" alt="Aqeel — AI systems you can audit"/>
 
 <a href="https://github.com/aqljbr">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=4FB3BF&center=true&vCenter=true&width=640&lines=Multi-agent+systems+that+show+their+work;Memory+that+knows+what's+current;Retrieval+that+cites+its+evidence;Full-stack%3A+TypeScript+%C2%B7+Python+%C2%B7+Go" alt="Typing summary"/>
@@ -15,9 +15,9 @@
 I'm a full-stack engineer building **AI systems people can trust**: agents that show their reasoning, memory that tracks what's true *now*, and retrieval that cites its sources. Most of what I build has an AI core wrapped in the plain backend engineering that makes it work in production.
 
 ```yaml
-focus:     [multi-agent systems, LLM memory, retrieval with citations, agent evaluation]
-languages: [TypeScript, Python, Go]
-belief:    "If you can't audit how an AI reached an answer, you can't trust the answer."
+focus:  [AI agents, LLM memory, cited retrieval]
+stack:  [TypeScript, Python, Go]
+belief: "No audit trail, no trust."
 ```
 
 ---
@@ -93,5 +93,5 @@ Teaches a system to recognise products from a handful of photos. **CLIP** embedd
 </p>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A2A6C,100:0B7A75&height=100&section=footer" width="100%" alt=""/>
 </div>
