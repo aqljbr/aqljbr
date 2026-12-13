@@ -71,7 +71,7 @@ Teaches a system to recognise products from a handful of photos. **CLIP** embedd
 |:-:|---|---|
 | 🎯 | **Modular Marketing OS** | Rules & decisioning platform: Go decision engine (gRPC + REST, in-memory cache, hot-reloaded rules, ClickHouse analytics), NestJS admin API with audit logs, admin UI and client SDK |
 | 🅿️ | **ESP32 Parking System** | Go backend talking to ESP32 sensors over MQTT, live WebSocket updates, PostgreSQL |
-| 🏷️ | [**Shopify Price Campaigns**](https://github.com/aqljbr/price-campaign-manager) | Embedded Shopify app for scheduled price changes with overlap prevention and price snapshots |
+| 🏷️ | **Shopify Price Campaigns** | Embedded Shopify app for scheduled price changes with overlap prevention and price snapshots |
 | 💳 | [**Paymob POS Summary**](https://github.com/aqljbr/paymob_pos_summary) | NestJS service that turns POS Excel/CSV exports into validated summaries |
 | 🍽️ | [**Beit El Fateer**](https://github.com/aqljbr/beitelfateer) | Bilingual QR restaurant menu with admin panel, PostgreSQL and Docker |
 
