@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B7A75,100:1A2A6C&height=200&section=header&text=Aqeel&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=AI%20systems%20you%20can%20audit&descAlignY=58&descSize=20" width="100%" alt="Aqeel — AI systems you can audit"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B7A75,100:1A2A6C&height=200&section=header&text=Aqeel&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=AI%20systems%20built%20around%20your%20business&descAlignY=58&descSize=20" width="100%" alt="Aqeel — AI systems built around your business"/>
 
 <a href="https://github.com/aqljbr">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=4FB3BF&center=true&vCenter=true&width=640&lines=Multi-agent+systems+that+show+their+work;Memory+that+knows+what's+current;Retrieval+that+cites+its+evidence;Full-stack%3A+TypeScript+%C2%B7+Python+%C2%B7+Go" alt="Typing summary"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=1B9AAA&center=true&vCenter=true&width=640&lines=Custom+AI+agents+for+real+business+problems;Your+data%2C+your+workflows%2C+your+rules;From+prototype+to+production;TypeScript+%C2%B7+Python+%C2%B7+Go" alt="Custom AI agents for real business problems"/>
 </a>
 
 </div>
@@ -12,34 +12,69 @@
 
 ### 👋 About me
 
-I'm a full-stack engineer building **AI systems people can trust**: agents that show their reasoning, memory that tracks what's true *now*, and retrieval that cites its sources. Most of what I build has an AI core wrapped in the plain backend engineering that makes it work in production.
+I'm a full-stack AI engineer. I build **AI systems shaped around how a business actually works**: its data, its workflows and the decisions it needs to make. No generic chatbots bolted on top. I handle the whole path, from understanding the problem to shipping the production backend that keeps it running.
 
 ```yaml
-focus:  [AI agents, LLM memory, cited retrieval]
-stack:  [TypeScript, Python, Go]
-belief: "No audit trail, no trust."
+start_with: the business problem, not the model
+build_on:   your data, tools and workflows
+ship:       production-ready, not demo-ready
 ```
 
 ---
 
-### 🧠 AI work
+### 🎯 What I build
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🤖 AI agents & decision support**<br/>
+Multi-agent systems that research, analyse and recommend, with the reasoning laid out so your team can act on it.
+
+</td>
+<td width="50%" valign="top">
+
+**🧠 Knowledge & memory systems**<br/>
+Retrieval and long-term memory over your own documents and data that stay current as your business changes.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**👁️ Vision & recognition**<br/>
+Systems that learn your products or assets from a handful of photos and recognise them instantly.
+
+</td>
+<td width="50%" valign="top">
+
+**⚙️ Backends & integrations**<br/>
+The production layer around the AI: APIs, rules engines, analytics, Shopify, POS and IoT integrations.
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🧠 Featured AI work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 #### ⚖️ [Mizan · ميزان](https://github.com/aqljbr/mizan)
-An AI consultant you can audit. A team of agents frames the decision, gathers evidence, analyses the data, simulates stakeholders, and gets **red-teamed by an independent checker** before giving a direct answer. Every step is written to a tamper-evident audit trail.
+An AI consulting team for business decisions. Agents frame the problem, gather evidence, analyse your data and simulate the people involved, then an independent reviewer challenges the draft before you get a direct answer with the numbers behind it.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Multi-agent](https://img.shields.io/badge/multi--agent-111?style=flat-square) ![Red teaming](https://img.shields.io/badge/red--teaming-111?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Multi-agent](https://img.shields.io/badge/multi--agent-111?style=flat-square) ![Decision support](https://img.shields.io/badge/decision%20support-111?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
 #### 🧬 Hippocampus <sub>· private</sub>
-A **memory-native** retrieval engine for knowledge that changes over time. Instead of ranking top-K chunks like RAG, it activates a small subset of memory and resolves the *current* truth with evidence lineage, using fewer units and fewer tokens than RAG baselines on TemporalFacts.
+Memory for AI that keeps up with a changing business. Instead of searching through piles of documents like standard RAG, it recalls just the facts that matter and knows which ones are current, using fewer tokens than RAG baselines on the TemporalFacts benchmark.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Graph memory](https://img.shields.io/badge/graph%20memory-111?style=flat-square) ![RAG alternative](https://img.shields.io/badge/RAG%20alternative-111?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![LLM memory](https://img.shields.io/badge/LLM%20memory-111?style=flat-square) ![Retrieval](https://img.shields.io/badge/retrieval-111?style=flat-square)
 
 </td>
 </tr>
@@ -47,7 +82,7 @@ A **memory-native** retrieval engine for knowledge that changes over time. Inste
 <td width="50%" valign="top">
 
 #### 📐 PlanTrace <sub>· private</sub>
-An evidence-led planning co-worker for Primavera P6 construction planners. Imports schedules as immutable revisions, computes float and the critical path, and ties every claim to a **cited source document**.
+An AI co-worker built for one specific job: construction planning in Primavera P6. It imports schedules, calculates float and the critical path, and links every finding back to the project documents.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
@@ -55,7 +90,7 @@ An evidence-led planning co-worker for Primavera P6 construction planners. Impor
 <td width="50%" valign="top">
 
 #### 🖼️ [Image-Memory](https://github.com/aqljbr/image-memory)
-Teaches a system to recognise products from a handful of photos. **CLIP** embeddings stored in **pgvector**, with a web console to train, search and inspect ranked matches.
+Product recognition for retail and inventory. Upload a few photos per product and it learns to identify them, using **CLIP** embeddings in **pgvector** with a web console to train, search and review matches.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
@@ -67,26 +102,26 @@ Teaches a system to recognise products from a handful of photos. **CLIP** embedd
 
 ### ⚙️ Systems I've built
 
-| | Project | What it does |
+| | Project | What it does for the business |
 |:-:|---|---|
-| 🎯 | **Modular Marketing OS** | Rules & decisioning platform: Go decision engine (gRPC + REST, in-memory cache, hot-reloaded rules, ClickHouse analytics), NestJS admin API with audit logs, admin UI and client SDK |
-| 🅿️ | **ESP32 Parking System** | Go backend talking to ESP32 sensors over MQTT, live WebSocket updates, PostgreSQL |
-| 🏷️ | **Shopify Price Campaigns** | Embedded Shopify app for scheduled price changes with overlap prevention and price snapshots |
-| 💳 | [**Paymob POS Summary**](https://github.com/aqljbr/paymob_pos_summary) | NestJS service that turns POS Excel/CSV exports into validated summaries |
+| 🎯 | **Modular Marketing OS** | Lets marketing teams set personalisation rules without code. Go decision engine (gRPC + REST, millisecond decisions, ClickHouse analytics), NestJS admin API, admin UI and client SDK |
+| 🅿️ | **ESP32 Parking System** | Live parking occupancy from ESP32 sensors over MQTT, with a Go backend, WebSocket dashboards and PostgreSQL |
+| 🏷️ | **Shopify Price Campaigns** | Scheduled, conditional price drops on Shopify stores, with overlap protection and automatic price restore |
+| 💳 | [**Paymob POS Summary**](https://github.com/aqljbr/paymob_pos_summary) | Turns raw POS exports into clean, validated sales summaries |
 
 ---
 
 ### 🛠️ Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,python,go,nestjs,fastapi,nodejs,react,postgres,docker,githubactions,linux&perline=11" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=ts,python,go,nestjs,fastapi,nodejs,react,postgres,docker,githubactions,linux&perline=11" alt="TypeScript, Python, Go, NestJS, FastAPI, Node.js, React, PostgreSQL, Docker, GitHub Actions, Linux"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LLM%20agents-0f2027?style=for-the-badge" alt="LLM agents"/>
-  <img src="https://img.shields.io/badge/RAG%20%26%20memory-203a43?style=for-the-badge" alt="RAG and memory"/>
-  <img src="https://img.shields.io/badge/CLIP%20%2F%20embeddings-2c5364?style=for-the-badge" alt="CLIP and embeddings"/>
-  <img src="https://img.shields.io/badge/gRPC-244c5a?style=for-the-badge" alt="gRPC"/>
+  <img src="https://img.shields.io/badge/AI%20agents-0B7A75?style=for-the-badge" alt="AI agents"/>
+  <img src="https://img.shields.io/badge/RAG%20%26%20LLM%20memory-12636F?style=for-the-badge" alt="RAG and LLM memory"/>
+  <img src="https://img.shields.io/badge/CLIP%20%2F%20embeddings-144C6E?style=for-the-badge" alt="CLIP and embeddings"/>
+  <img src="https://img.shields.io/badge/gRPC-17396D?style=for-the-badge" alt="gRPC"/>
   <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" alt="ClickHouse"/>
   <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT"/>
 </p>
